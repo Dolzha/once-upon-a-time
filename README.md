@@ -1,25 +1,29 @@
-# Once Upon a Time — лендинг винтажного магазина
+# 🧥 Once Upon a Time — Vintage Store Landing
 
-Лендинг магазина винтажной одежды (Екатеринбург): тёплая «бумажная» эстетика, каталог избранных вещей, форма заявки. Без сборщика — React и JSX компилируются прямо в браузере.
+A landing page for a vintage clothing store. A warm, paper-like aesthetic with a curated catalog and a request form. No bundler — React and JSX compile directly in the browser.
 
-🔗 **Живая версия:** https://once-upon-a-time-orcin.vercel.app
+**🔗 Live demo: [once-upon-a-time-orcin.vercel.app](https://once-upon-a-time-orcin.vercel.app)**
 
-## Стек
+![Once Upon a Time preview](preview.jpg)
 
-- **React 18** (UMD) + **Babel standalone** (JSX компилируется в браузере)
-- Чистый CSS
-- Шрифты Cormorant Garamond / EB Garamond / Inter
+## Features
 
-## Запуск локально
+- Editorial hero and a catalog of selected items
+- Request form (UI)
+- Warm, typography-driven design
 
-Babel-in-browser подгружает JSX через fetch, поэтому нужен HTTP-сервер (двойной клик не подойдёт):
+## Tech stack
+
+- **React 18** (UMD) + **Babel standalone** (in-browser JSX)
+- Plain CSS
+- Cormorant Garamond / EB Garamond / Inter
+
+## Getting started
+
+The in-browser Babel loads JSX via fetch, so a local HTTP server is required (opening the file directly won't work):
 
 ```bash
 python -m http.server 8765
 ```
 
-Затем открыть http://localhost:8765/
-
-## О проекте
-
-Учебный портфолио-проект. Магазин вымышленный, создан для демонстрации навыков вёрстки и компонентного подхода без сборщика.
+Then open http://localhost:8765/
